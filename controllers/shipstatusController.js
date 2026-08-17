@@ -1,6 +1,6 @@
-const Shipstatus = require("./models/Shipstatus");
+const Shipstatus = require("./models/shipstatus");
 
-const getshipstatus = async (req, res) => {
+const shipstatus = async (req, res) => {
     try {
 
         const { vessel_id, voyage_number, destination } = req.body;
@@ -64,4 +64,4 @@ const getshipstatus = async (req, res) => {
     }
 };
 
-module.exports = { getshipstatus };
+module.exports = { shipstatus };

@@ -1,6 +1,8 @@
 const express = require("express");
 const connectDB = require("./config/db");
 const shipRoute = require("./routes/shipRoute");
+const shipstatusRoute = require("./routes/shipstatusRoute");
+
 
 const app = express();
 app.use(express.json());
@@ -9,6 +11,8 @@ app.use(express.json());
 connectDB();
 //register ship
 app.use("/api", shipRoute);
+//shipstatus
+app.use("/api", shipstatusRoute);
 
 //check srever running or not
 app.get("/", (req, res) => {
